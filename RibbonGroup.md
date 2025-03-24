@@ -1,0 +1,41 @@
+﻿## RibbonGroup
+
+In the markup file this control is called **Group**
+
+**Public constructors, methods, properties and events:**
+
+**Constructors:**
+
+| Name                                | Description                                                  |
+| ----------------------------------- | ------------------------------------------------------------ |
+|                                     |                                                              |
+| RibbonGroup(RibbonStrip, uint) |  Initializes a new instance of the RibbonGroup class.|
+
+**Methods:**
+
+**Properties:**
+
+| Name                                | Description                                                  |
+| ----------------------------------- | ------------------------------------------------------------ |
+|                                     |                                                              |
+| CommandId | Get the Id; set by constructor. |
+| CommandType | Get the CommandType. Before this control is in view by the UI, the CommandType is Unknown. After this control is first time in UI view the CommandType is Group. |
+| Name | Get, Set an optional Name. |
+| Ribbon | Get the RibbonStrip (set by constructor). |
+| Keytip | Get, Set a Keytip string. If Keytip is only set by Markup resource you get a value of null (nothing). |
+| Label | Get, Set a Label (LabelTitle) string. If Label is only set by Markup resource you get a value of null (nothing). |
+| TooltipTitle | Get, Set a TooltipTitle string. If TooltipTitle is only set by Markup resource you get a value of null (nothing). |
+| TooltipDescription | Get, Set a TooltipDescription string. If TooltipDescription is only set by Markup resource you get a value of null (nothing). |
+| LargeImage | Get, Set IUIImage. If value is only set by Markup resource you get a value of null (nothing). |
+| SmallImage | Get, Set IUIImage. If value is only set by Markup resource you get a value of null (nothing). |
+| LargeHighContrastImage | Get, Set IUIImage. If value is only set by Markup resource you get a value of null (nothing). |
+| SmallHighContrastImage | Get, Set IUIImage. If value is only set by Markup resource you get a value of null (nothing). |
+| Tag | Get, Set an optional Tag. |
+
+**Events:**
+
+| Name                                | Description                                                  |
+| ----------------------------------- | ------------------------------------------------------------ |
+|                                     |                                                              |
+| CreateUICommand                     | Control is created by the Ribbon Framework                   |
+| DestroyUICommand                    | Control is destroyed by the Ribbon Framework                 |

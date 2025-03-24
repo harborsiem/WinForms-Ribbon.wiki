@@ -7,3 +7,7 @@ This is a **.NET (Core)** implementation of the **"Microsoft Windows Ribbon Fram
 - RibbonTools64.exe one can also use for designing, building and previewing when you use other programming languages like C++
 - For all components (**RibbonFramework.dll, RibbonTools64.exe**) there are setup files available. See Releases page. Please install the latest version. (Todo)
 - And of course there are a lot of **samples** and **documentation**. (Todo)
+
+***
+
+See documentation in this Wiki (**Table of contents** on the right sidebar).

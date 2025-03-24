@@ -1,0 +1,43 @@
+﻿## RibbonRecentItems
+
+In the markup file this control is called **RecentItems**
+
+**Public constructors, methods, properties and events:**
+
+**Constructors:**
+
+| Name                                | Description                                                  |
+| ----------------------------------- | ------------------------------------------------------------ |
+|                                     |                                                              |
+| RibbonRecentItems(RibbonStrip, uint) | Initializes a new instance of the RibbonRecentItems class. |
+
+**Methods:**
+
+| Name                                | Description                                                  |
+| ----------------------------------- | ------------------------------------------------------------ |
+|                                     |                                                              |
+| PutElement(RecentItemsPropertySet) | Put a RecentItemsPropertySet to RecentItems to first position. Remove unpinned elements at the end of list if the list is full. |
+
+**Properties:**
+
+| Name                                | Description                                                  |
+| ----------------------------------- | ------------------------------------------------------------ |
+|                                     |                                                              |
+| CommandId | Get the Id; set by constructor. |
+| CommandType | Get the CommandType. Before this control is in view by the UI, the CommandType is Unknown. After this control is first time in UI view the CommandType is RecentItems. |
+| Name | Get, Set an optional Name. |
+| Ribbon | Get the RibbonStrip (set by constructor). |
+| Keytip | Get or set a Keytip string. If Keytip is only set by Markup resource you get a value of null (nothing). |
+| Tag | Get, Set an optional Tag. |
+| RecentItems | Get a List of RecentItemsPropertySet. |
+| MaxCount | Get maximum count of RecentItems, designed in Markup. Only available when ApplicationMenu is clicked. |
+
+**Events:**
+
+| Name                                | Description                                                  |
+| ----------------------------------- | ------------------------------------------------------------ |
+|                                     |                                                              |
+| SelectedChanged | User can handle the selected item. EventArgs are SelectedChangedEventArgs. |
+| PinnedChanged | User can handle the changed pinned items. EventArgs are PinnedChangedEventArgs. |
+| CreateUICommand                     | Control is created by the Ribbon Framework                   |
+| DestroyUICommand                    | Control is destroyed by the Ribbon Framework                 |
