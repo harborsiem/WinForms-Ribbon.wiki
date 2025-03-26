@@ -1,7 +1,7 @@
 ﻿## RibbonStrip
 
 Main class, derived from System.Windows.Forms.Control.
-This class can be placed by the WinForms designer to a Form.
+This class can be placed by the WinForms designer to a *Form* with *Top* docking.
 
 **Public constructors, methods, properties and events:**
 
@@ -17,8 +17,8 @@ This class can be placed by the WinForms designer to a Form.
 | Name                                | Description                                                  |
 | ----------------------------------- | ------------------------------------------------------------ |
 |                                     |                                                              |
-| LoadSettingsFromStream(Stream) |  The LoadSettingsFromStream method is useful for persisting ribbon state, such as Quick Access Toolbar (QAT) items, across application instances. |
-| SaveSettingsToStream(Stream) |  The SaveSettingsToStream method is useful for persisting ribbon state, such as Quick Access Toolbar (QAT) items, across application instances. |
+| LoadSettingsFromStream(Stream) |  The LoadSettingsFromStream method is useful for persisting ribbon state, such as Quick Access Toolbar (QAT) items, across application instances. See also property QatSettingsFile. |
+| SaveSettingsToStream(Stream) |  The SaveSettingsToStream method is useful for persisting ribbon state, such as Quick Access Toolbar (QAT) items, across application instances. See also property QatSettingsFile. |
 | SetBackgroundColor(UI_HSBCOLOR) | Method for color handling to the ribbon. Change ribbon background colors. |
 | SetHighlightColor(UI_HSBCOLOR) | Method for color handling to the ribbon. Change ribbon highlight colors. |
 | SetTextColor(UI_HSBCOLOR) | Method for color handling to the ribbon. Change ribbon text colors. |
@@ -31,17 +31,17 @@ This class can be placed by the WinForms designer to a Form.
 | ShowContextPopup(uint, int, int) | Shows a predefined context popup at a specific location. The first parameter is the Command Id of the popup. The other parameters are the screen position for the popup. |
 | SetDarkModeRibbon(bool) | Darkmode or Lightmode for the Ribbon. Newer Windows version required. |
 | GetDarkModeRibbon() (bool) | Darkmode or Lightmode for the Ribbon. Newer Windows version required. |
-| GetRibbonControlById(uint) (IRibbonControl) | . |
+| GetRibbonControlById(uint) (IRibbonControl) | Get a ribbon control by CommandId. |
 
 **Design time Properties:**
 
 | Name                                | Description                                                  |
 | ----------------------------------- | ------------------------------------------------------------ |
 |                                     |                                                              |
-| MarkupResource (string) | MarkupResource is a reference to an embedded resource file in your project, which contains the compiled RibbonMarkup.xml from the build process with the RibbonTools. Set the Property ResourceName of the Ribbon Control to 'Default namespace of your application assembly'.RibbonMarkup.ribbon. The Ribbon property ResourceName can also be a file-based resource file. In case of a file-based resource file the name must start with file:// like a Uri path. If the RibbonMarkup.ribbon is located in the same path as the application.exe, then you can define `ResourceName = file://RibbonMarkup.ribbon` If you have a special directory for the path you can also write `ResourceName = file://{LocalApplicationData}/your_path/RibbonMarkup.ribbon`. Localization is also supported with the file-based resource file. Names of special directories one can find in [Environment.SpecialFolder](https://docs.microsoft.com/en-Us/dotnet/api/system.environment.specialfolder?view=netframework-3.5) |
-| ResourceIdentifier (string) | If you use not the default ***name*** parameter for the ribbon compiler uicc.exe, you can set it here. Normally leave this property empty. (since Ribbon Library 2.8.8) |
-| ShortcutTableResourceName (string) | In the shortcut file are definitions to the markup commands and their corresponding shortcut keys. Add this file to your project as an embedded resource. The shortcut table is optional. Set the Ribbon Control Property ShortcutTableResourceName to 'Default namespace of your application assembly.name-of-the-shortcut-file' or leave it empty. |
-| QatSettingsFile (string)           | Qat settings are stored to LocalAppData\\"AssemblyName"                      |
+| MarkupResource (string) | MarkupResource is a reference to an embedded resource file in your project, which contains the compiled RibbonMarkup.xml from the build process with the RibbonTools64. Set the Property MarkupResource of the RibbonStrip to 'Default namespace of your application assembly'.RibbonMarkup.ribbon. The RibbonStrip property MarkupResource can also be a file-based resource file. In case of a file-based resource file the name must start with file:// like a Uri path. If the RibbonMarkup.ribbon is located in the same path as the application.exe, then you can define `MarkupResource = file://RibbonMarkup.ribbon` If you have a special directory for the path you can also write `MarkupResource = file://{LocalApplicationData}/your_path/RibbonMarkup.ribbon`. Localization is also supported with the file-based resource file. Names of special directories one can find in [Environment.SpecialFolder](https://docs.microsoft.com/en-Us/dotnet/api/system.environment.specialfolder?view=netframework-3.5) |
+| ResourceIdentifier (string) | If you not use the default ***name*** parameter for the ribbon compiler uicc.exe, you can set it here. Normally leave this property empty (null). |
+| ShortcutTableResourceName (string) | In the shortcut file are definitions to the markup commands and their corresponding shortcut keys. Add this file to your project as an embedded resource. The shortcut table is optional. Set the RibbonStrip Property ShortcutTableResourceName to 'Default namespace of your application assembly.name-of-the-shortcut-file' or leave it empty. |
+| QatSettingsFile (string)           | Qat settings are load / stored from / to LocalAppData\\"AssemblyName". |
 
 **Properties:**
 
@@ -54,14 +54,14 @@ This class can be placed by the WinForms designer to a Form.
 | QuickAccessToolbarDock |  Specifies whether the quick access toolbar is docked at the top or at the bottom. |
 | ApplicationButtonColor | Get or set color of application button. Newer Windows version required. |
 | DarkModeRibbon | Get or set Darkmode or Lightmode for the Ribbon. Newer Windows version required. |
-| MarkupHandle | The LoadLibrary handle from MarkupResource. |
+| MarkupHandle | The LoadLibrary handle for MarkupResource. |
 
 **Events:**
 
 | Name                                | Description                                                  |
 | ----------------------------------- | ------------------------------------------------------------ |
 |                                     |                                                              |
-| RibbonEventException | User can handle untrapped Exceptions in the other events of the Ribbon controls like Buttons ExecuteEvent. |
+| RibbonEventException | User can handle untrapped Exceptions in the other events of the Ribbon controls like RibbonButton Click event. |
 | RibbonHeightChanged | This event fires when the RibbonStrip height changed. |
 | ViewCreated | This event fired when the view is created. You can use it for loading the settings. |
 | ViewDestroy | This event fired when the view is in destroy. You can use it for saving the settings. |

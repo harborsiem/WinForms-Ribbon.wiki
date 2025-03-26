@@ -6,7 +6,7 @@ SelectedRecentEventArgs is derived from EventArgs
 
 **Constructors:**
 
-SelectedRecentEventArgs is created by RibbonRecentItems for the event SelectedChanged
+SelectedRecentEventArgs is created by *RibbonRecentItems* for the event *SelectedChanged*
 
 **Methods:**
 

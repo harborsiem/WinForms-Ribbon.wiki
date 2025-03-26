@@ -1,13 +1,13 @@
 ﻿## FontPropertyStore
 
-FontPropertyStore is a helper class for RibbonFontControl
+FontPropertyStore is a helper class for *RibbonFontControl*. Only Get properties supported.
 
 **Public constructors, methods, properties and events:**
 
 **Constructors:**
 
-FontPropertyStore is created by FontControlEventArgs for the events FontChanged, Preview and CancelPreview.
-Property CurrentFontStore in FontControlEventArgs.
+FontPropertyStore is created by *FontControlEventArgs* for the events *FontChanged*, *Preview* and *CancelPreview*.
+Property *CurrentFontStore* in *FontControlEventArgs*.
 
 **Methods:**
 

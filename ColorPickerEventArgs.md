@@ -6,7 +6,7 @@ ColorPickerEventArgs is derived from EventArgs
 
 **Constructors:**
 
-ColorPickerEventArgs is created by [RibbonDropDownColorPicker](RibbonDropDownColorPicker) for the events ColorChanged, Preview and CancelPreview
+ColorPickerEventArgs is created by [*RibbonDropDownColorPicker*](RibbonDropDownColorPicker) for the events *ColorChanged*, *Preview* and *CancelPreview*
 
 **Methods:**
 

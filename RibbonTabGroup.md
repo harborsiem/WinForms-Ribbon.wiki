@@ -23,10 +23,10 @@ In the markup file this control is called **TabGroup**
 | ContextAvailable | Get, Set ContextAvailable. |
 | Name |  Get, Set an optional Name. |
 | Ribbon | Get the RibbonStrip (set by constructor). |
-| Keytip | Get or set a Keytip string. If Keytip is only set by Markup resource you get a value of null (nothing). |
-| Label | Get or set a Label (LabelTitle) string. If Label is only set by Markup resource you get a value of null (nothing). |
-| TooltipTitle | Get or set a TooltipTitle string. If TooltipTitle is only set by Markup resource you get a value of null (nothing). |
-| TooltipDescription | Get or set a TooltipDescription string. If TooltipDescription is only set by Markup resource you get a value of null (nothing). |
+| Keytip | Get, Set a Keytip string. If Keytip is only set by Markup resource you get a value of null (nothing). |
+| Label | Get, Set a Label (LabelTitle) string. If Label is only set by Markup resource you get a value of null (nothing). |
+| TooltipTitle | Get, Set a TooltipTitle string. If TooltipTitle is only set by Markup resource you get a value of null (nothing). |
+| TooltipDescription | Get, Set a TooltipDescription string. If TooltipDescription is only set by Markup resource you get a value of null (nothing). |
 | Tag |  Get, Set an optional Tag. |
 
 **Events:**

@@ -1,6 +1,6 @@
 ﻿### RecentItemsPropertySet
 
-This class is used in RibbonRecentItems control which are set to RecentItems IList.
+This class is used in *RibbonRecentItems* control which are set to *RecentItems* IList.
 It is a helper class which implements COM interface IUISimplePropertySet.
 
 

@@ -1,6 +1,6 @@
 ﻿## GalleryCommandPropertySet
 
-This class is used in Gallery controls (RibbonDropDownGallery, RibbonInRibbonGallery, RibbonSplitGallery) which are set to a command collection for the GalleryCommandItemsSource (ItemsSource).
+This class is used in Gallery controls (*RibbonDropDownGallery*, *RibbonInRibbonGallery*, *RibbonSplitGallery*) which are set to a command collection for the *GalleryCommandItemsSource* (ItemsSource).
 It is a helper class which implements COM interface IUISimplePropertySet and is derived from abstract class AbstractPropertySet which implements IUISimplePropertySet.
 
 **Public constructors, methods, properties and events:**

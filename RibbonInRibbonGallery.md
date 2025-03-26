@@ -15,8 +15,8 @@ In the markup file this control is called **InRibbonGallery**
 
 | Name                                | Description                                                  |
 | ----------------------------------- | ------------------------------------------------------------ |
-| InvalidateCategories()              |                                                              |
-| InvalidateItemsSource)              |                                                              |
+| InvalidateCategories()              | Invalidates the GalleryCategories.                           |
+| InvalidateItemsSource)              | Invalidates the GalleryItemItemsSource or GalleryCommandItemsSource. |
 
 **Properties:**
 
@@ -28,14 +28,14 @@ In the markup file this control is called **InRibbonGallery**
 | Enabled |  Get, Set the enabled state. |
 | Name |  Get, Set an optional Name. |
 | Ribbon | Get the RibbonStrip (set by constructor). |
-| Keytip | Get or set a Keytip string. If Keytip is only set by Markup resource you get a value of null (nothing). |
-| Label | Get or set a Label (LabelTitle) string. If Label is only set by Markup resource you get a value of null (nothing). |
-| TooltipTitle | Get or set a TooltipTitle string. If TooltipTitle is only set by Markup resource you get a value of null (nothing). |
-| TooltipDescription | Get or set a TooltipDescription string. If TooltipDescription is only set by Markup resource you get a value of null (nothing). |
-| LargeImage | Get or set IUIImage. If value is only set by Markup resource you get a value of null (nothing). |
-| SmallImage | Get or set IUIImage. If value is only set by Markup resource you get a value of null (nothing). |
-| LargeHighContrastImage | Get or set IUIImage. If value is only set by Markup resource you get a value of null (nothing). |
-| SmallHighContrastImage | Get or set IUIImage. If value is only set by Markup resource you get a value of null (nothing). |
+| Keytip | Get, Set a Keytip string. If Keytip is only set by Markup resource you get a value of null (nothing). |
+| Label | Get, Set a Label (LabelTitle) string. If Label is only set by Markup resource you get a value of null (nothing). |
+| TooltipTitle | Get, Set a TooltipTitle string. If TooltipTitle is only set by Markup resource you get a value of null (nothing). |
+| TooltipDescription | Get, Set a TooltipDescription string. If TooltipDescription is only set by Markup resource you get a value of null (nothing). |
+| LargeImage | Get, Set IUIImage. If value is only set by Markup resource you get a value of null (nothing). |
+| SmallImage | Get, Set IUIImage. If value is only set by Markup resource you get a value of null (nothing). |
+| LargeHighContrastImage | Get, Set IUIImage. If value is only set by Markup resource you get a value of null (nothing). |
+| SmallHighContrastImage | Get, Set IUIImage. If value is only set by Markup resource you get a value of null (nothing). |
 | Tag | Get, Set an optional Tag. |
 | SelectedItem | Get, Set a SelectedItem. |
 | GalleryCategories | Get a GalleryCategories. |

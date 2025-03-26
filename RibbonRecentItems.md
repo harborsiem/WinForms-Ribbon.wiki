@@ -27,10 +27,10 @@ In the markup file this control is called **RecentItems**
 | CommandType | Get the CommandType. Before this control is in view by the UI, the CommandType is Unknown. After this control is first time in UI view the CommandType is RecentItems. |
 | Name | Get, Set an optional Name. |
 | Ribbon | Get the RibbonStrip (set by constructor). |
-| Keytip | Get or set a Keytip string. If Keytip is only set by Markup resource you get a value of null (nothing). |
+| Keytip | Get, Set a Keytip string. If Keytip is only set by Markup resource you get a value of null (nothing). |
 | Tag | Get, Set an optional Tag. |
 | RecentItems | Get a List of RecentItemsPropertySet. |
-| MaxCount | Get maximum count of RecentItems, designed in Markup. Only available when ApplicationMenu is clicked. |
+| MaxCount | Get maximum count of RecentItems, designed in Markup. Only available when ApplicationMenu is first time clicked. |
 
 **Events:**
 

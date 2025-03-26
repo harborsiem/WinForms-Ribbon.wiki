@@ -41,13 +41,14 @@
 	* [RecentItemsPropertySet](RecentItemsPropertySet)
 
 * RibbonFramework classes, interfaces, enums
+	* [CollectionItem](CollectionItem)
 	* [EventLogger](EventLogger)
-	* [IRibbonControl](IRibbonControl)
-	* [UICollection of T](UICollection)
 	* [FontPropertyStore](FontPropertyStore)
-	* [UI_HSBCOLOR](UI_HSBCOLOR)
 	* [Framework Enums](FrameworkEnums)
-	* [UIImage](UIImage)
+	* [IRibbonControl](IRibbonControl)
 	* [SelectedItem of T](SelectedItem)
+	* [UICollection of T](UICollection)
+	* [UI_HSBCOLOR](UI_HSBCOLOR)
+	* [UIImage](UIImage)
 
 

@@ -19,6 +19,6 @@ CollectionItem is created by *UICollection&lt;T&gt;* for the event *ChangedEvent
 | ----------------------------------- | ------------------------------------------------------------ |
 |                                     |                                                              |
 | Sender | Get a IRibbonControl. |
-| CollectionType | Get Enum CollectionType(ItemsSource, Categories, QatItemsSource, CommandItemsSource). |
+| CollectionType | Get Enum CollectionType (ItemsSource, Categories, QatItemsSource, CommandItemsSource). |
 
 **Events:**

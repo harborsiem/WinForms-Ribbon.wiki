@@ -1,13 +1,14 @@
 ﻿## UICollection&lt;T&gt;
 
-UICollection&lt;T&gt; is a helper class
+UICollection&lt;T&gt; is a helper class. T is a Type AbstractPropertySet (*GalleryItemPropertySet*, *GalleryCommandPropertySet*, *QatCommandPropertySet*)
 
 **Public constructors, methods, properties and events:**
 
 **Constructors:**
 
-UICollection&lt;T&gt; is created by GalleryItem controls *RibbonComboBox*, *RibbonDropDownGallery*, *RibbonInRibbonGallery* and *RibbonSplitButtonGallery* for the events *SelectedIndexChanged*, *Preview* and *CancelPreview*
-In the control *RibbonQuickAccessToolbar* it is also created.
+UICollection&lt;T&gt; is created by GalleryItem controls *RibbonComboBox*, *RibbonDropDownGallery*, *RibbonInRibbonGallery* and *RibbonSplitButtonGallery*
+ for properties *GalleryCategories*, *GalleryItemItemsSource*, *GalleryCommandItemsSource*.
+In the control *RibbonQuickAccessToolbar* it is also created for property *QatItemsSource*.
 
 **Methods:**
 
@@ -19,7 +20,6 @@ In the control *RibbonQuickAccessToolbar* it is also created.
 | GetEnumerator() |  Get the the Enumerator. |
 | Insert(int, T) |  Insert an item of Type T by index. |
 | RemoveAt(int) |  Remove an item of Type T by index. |
-| Indexer(int) | Get an item of Type T by index. Replace an item by index. |
 
 **Properties:**
 
@@ -28,6 +28,7 @@ In the control *RibbonQuickAccessToolbar* it is also created.
 |                                     |                                                              |
 | CollectionList |  Get a readonly collection list. |
 | Count |  Get count of items in the collection. |
+| Item[int] | Get an item of Type T by index. Set: Replace an item by index. |
 
 **Events:**
 

@@ -1,6 +1,6 @@
 ﻿## UIImage
 
-Helper class for COM interface IUIImage
+Helper class for COM interface IUIImage.
 
 **Public constructors, methods, properties and events:**
 

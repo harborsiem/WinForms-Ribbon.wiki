@@ -23,8 +23,8 @@ In the markup file this control is called **ApplicationMenu**
 | Name | Get, Set an optional Name. |
 | Ribbon | Get the RibbonStrip (set by constructor). |
 | Tag |  Get, Set an optional Tag. |
-| TooltipTitle | Get or set a TooltipTitle string. If TooltipTitle is only set by Markup resource you get a value of null (nothing). |
-| TooltipDescription | Get or set a TooltipDescription string. If TooltipDescription is only set by Markup resource you get a value of null (nothing). |
+| TooltipTitle | Get, Set a TooltipTitle string. If TooltipTitle is only set by Markup resource you get a value of null (nothing). |
+| TooltipDescription | Get, Set a TooltipDescription string. If TooltipDescription is only set by Markup resource you get a value of null (nothing). |
 
 **Events:**
 

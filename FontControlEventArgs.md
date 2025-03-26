@@ -6,7 +6,7 @@ FontControlEventArgs is derived from EventArgs
 
 **Constructors:**
 
-FontControlEventArgs is created by RibbonFontControl for the events FontChanged, Preview and CancelPreview
+FontControlEventArgs is created by *RibbonFontControl* for the events *FontChanged*, *Preview* and *CancelPreview*
 
 **Methods:**
 
