@@ -51,4 +51,7 @@
 	* [UI_HSBCOLOR](UI_HSBCOLOR)
 	* [UIImage](UIImage)
 
-
+* RibbonTools
+    * [RibbonTools64](RibbonTools64)
+	; Development support for creating markup files for the Ribbon framework.
+	* [Convert Image to ARGB Bitmap](Convert-Image-to-Alpha-Bitmap)
