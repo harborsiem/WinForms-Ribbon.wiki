@@ -35,6 +35,7 @@
 	* [SelectedRecentEventArgs](SelectedRecentEventArgs)
 
 * RibbonFramework PropertySet classes
+	* [CategoriesPropertySet](CategoriesPropertySet)
 	* [GalleryCommandPropertySet](GalleryCommandPropertySet)
 	* [GalleryItemPropertySet](GalleryItemPropertySet)
 	* [QatCommandPropertySet](QatCommandPropertySet)

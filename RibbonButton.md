@@ -28,10 +28,10 @@ In the markup file this control is called **Button**
 | LabelDescription | Get, Set a LabelDescription string. (unused) If LabelDescription is only set by Markup resource you get a value of null (nothing). |
 | TooltipTitle | Get, Set a TooltipTitle string. If TooltipTitle is only set by Markup resource you get a value of null (nothing). |
 | TooltipDescription | Get, Set a TooltipDescription string. If TooltipDescription is only set by Markup resource you get a value of null (nothing). |
-| LargeImage | Get, Set IUIImage. If value is only set by Markup resource you get a value of null (nothing). |
-| SmallImage | Get, Set IUIImage. If value is only set by Markup resource you get a value of null (nothing). |
-| LargeHighContrastImage | Get, Set IUIImage. If value is only set by Markup resource you get a value of null (nothing). |
-| SmallHighContrastImage | Get, Set IUIImage. If value is only set by Markup resource you get a value of null (nothing). |
+| LargeImage | Get, Set UIImage. If value is only set by Markup resource you get a value of null (nothing). |
+| SmallImage | Get, Set UIImage. If value is only set by Markup resource you get a value of null (nothing). |
+| LargeHighContrastImage | Get, Set UIImage. If value is only set by Markup resource you get a value of null (nothing). |
+| SmallHighContrastImage | Get, Set UIImage. If value is only set by Markup resource you get a value of null (nothing). |
 | Tag |  Get, Set an optional Tag. |
 
 **Events:**

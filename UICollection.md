@@ -1,6 +1,6 @@
 ﻿## UICollection&lt;T&gt;
 
-UICollection&lt;T&gt; is a helper class. T is a Type AbstractPropertySet (*GalleryItemPropertySet*, *GalleryCommandPropertySet*, *QatCommandPropertySet*)
+UICollection&lt;T&gt; is a helper class. T is a Type AbstractPropertySet (*CategoriesPropertySet*, *GalleryItemPropertySet*, *GalleryCommandPropertySet*, *QatCommandPropertySet*)
 
 **Public constructors, methods, properties and events:**
 
