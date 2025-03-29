@@ -1,5 +1,10 @@
 
 # Table of contents
+* Basics
+   * [Introduction, Background on the windows ribbon framework](Introduction)
+   * [Basic Ribbon Wrapper](Basic-Ribbon-Wrapper)
+   ; Basic .NET wrappers for windows ribbon framework.
+   * [Quickstart Tutorial](Quickstart-Tutorial)
 
 * RibbonFramework Controls
 	* [RibbonStrip](RibbonStrip)
@@ -51,6 +56,11 @@
 	* [UICollection of T](UICollection)
 	* [UI_HSBCOLOR](UI_HSBCOLOR)
 	* [UIImage](UIImage)
+
+* RibbonFramework features
+    * [ApplicationModes]()
+	* [Changing ribbon colors]()
+	* [SizeDefinition]()
 
 * RibbonTools
     * [RibbonTools64](RibbonTools64)

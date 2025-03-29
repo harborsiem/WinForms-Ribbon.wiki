@@ -16,7 +16,7 @@ In the markup file this control is called **ComboBox**
 | Name                                | Description                                                  |
 | ----------------------------------- | ------------------------------------------------------------ |
 | InvalidateCategories()              | Invalidates the GalleryCategories.                           |
-| InvalidateItemsSource)              | Invalidates the GalleryItemItemsSource.                      |
+| InvalidateItemsSource()             | Invalidates the GalleryItemItemsSource.                      |
 
 **Properties:**
 

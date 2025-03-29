@@ -19,9 +19,9 @@ It is a helper class which implements COM interface IUISimplePropertySet and is 
 | Name                                | Description                                                  |
 | ----------------------------------- | ------------------------------------------------------------ |
 |                                     |                                                              |
-| CategoryId | Get or set a CategoryId. |
-| Label | Get or set a Label (LabelTitle) string. |
-| ItemImage | Get or set UIImage. |
+| CategoryId | Get, Set a CategoryId. |
+| Label | Get, Set a Label (LabelTitle) string. |
+| ItemImage | Get, Set UIImage. |
 | Tag |  Get, Set an optional Tag. |
 
 

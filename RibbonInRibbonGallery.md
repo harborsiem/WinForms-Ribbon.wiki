@@ -16,7 +16,7 @@ In the markup file this control is called **InRibbonGallery**
 | Name                                | Description                                                  |
 | ----------------------------------- | ------------------------------------------------------------ |
 | InvalidateCategories()              | Invalidates the GalleryCategories.                           |
-| InvalidateItemsSource)              | Invalidates the GalleryItemItemsSource or GalleryCommandItemsSource. |
+| InvalidateItemsSource()             | Invalidates the GalleryItemItemsSource or GalleryCommandItemsSource. |
 
 **Properties:**
 

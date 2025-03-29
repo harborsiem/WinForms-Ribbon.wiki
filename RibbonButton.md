@@ -39,6 +39,6 @@ In the markup file this control is called **Button**
 | Name                                | Description                                                  |
 | ----------------------------------- | ------------------------------------------------------------ |
 |                                     |                                                              |
-| Click | User can handle the click of the button.|
+| Click | User can handle the click of the button. |
 | CreateUICommand                     | Control is created by the Ribbon Framework                   |
 | DestroyUICommand                    | Control is destroyed by the Ribbon Framework                 |

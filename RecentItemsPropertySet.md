@@ -25,8 +25,8 @@ It is a helper class which implements COM interface IUISimplePropertySet.
 | Name                                | Description                                                  |
 | ----------------------------------- | ------------------------------------------------------------ |
 |                                     |                                                              |
-| Label | Get or set a Label (LabelTitle) string. |
-| LabelDescription | Get or set a Description string. |
+| Label | Get, Set a Label (LabelTitle) string. |
+| LabelDescription | Get, Set a Description string. |
 | Pinned |  Get, Set a Pinned status. |
 
 **Events:**

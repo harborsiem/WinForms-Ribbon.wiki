@@ -17,7 +17,7 @@ In the control *RibbonQuickAccessToolbar* it is also created for property *QatIt
 |                                     |                                                              |
 | Add(T) | Add an item of Type T. |
 | Clear() | Clear the collection. |
-| GetEnumerator() |  Get the the Enumerator. |
+| GetEnumerator() |  Get the Enumerator. |
 | Insert(int, T) |  Insert an item of Type T by index. |
 | RemoveAt(int) |  Remove an item of Type T by index. |
 
