@@ -5,6 +5,8 @@
    * [Basic Ribbon Wrapper](Basic-Ribbon-Wrapper)
    ; Basic .NET wrappers for windows ribbon framework.
    * [Quickstart Tutorial](Quickstart-Tutorial)
+   * [First WinForms Ribbon Application](First-WinForms-Ribbon-Application)
+   ; How to create an empty WinForms application with ribbon support.
 
 * RibbonFramework Controls
 	* [RibbonStrip](RibbonStrip)
@@ -65,4 +67,9 @@
 * RibbonTools
     * [RibbonTools64](RibbonTools64)
 	; Development support for creating markup files for the Ribbon framework.
-	* [Convert Image to ARGB Bitmap](Convert-Image-to-Alpha-Bitmap)
+   * [Create a new project](Create-a-new-project)
+   Create a WordPad sample project
+   * [Specifying Ribbon Commands](Specifying-Ribbon-Commands)
+   * [Designing Ribbon Views](Designing-Ribbon-Views)
+   * [Preview the Ribbon](Preview-the-Ribbon)
+   * [Convert Image to ARGB Bitmap](Convert-Image-to-Alpha-Bitmap)

@@ -16,6 +16,7 @@ In the markup file this control is called **RecentItems**
 | Name                                | Description                                                  |
 | ----------------------------------- | ------------------------------------------------------------ |
 |                                     |                                                              |
+| Invalidate()              | Invalidates the RecentItems.                           |
 | PutElement(RecentItemsPropertySet) | Put a RecentItemsPropertySet to RecentItems to first position. Remove unpinned elements at the end of list if the list is full. |
 
 **Properties:**

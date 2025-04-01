@@ -4,8 +4,8 @@
 This tool does support not only the .NET languages C# and Visual Basic, rather than languages like C++ and others.
 
 Go to the Releases page of this [GitHub](https://github.com/harborsiem/WinForms-Ribbon) repository
-and copy and unzip the latest version of "msi.zip" to your computer.
-Install the unzipped files "RibbonFramework.msi" and "RibbonTools64.msi".
+and copy and unzip the latest version of "RibbonTools.zip" to your computer.
+Install the unzipped file "RibbonTools.msi".
 You have also to install the Microsoft Windows SDK and the Visual Studio C++ Tools.
 
 > !Note:  

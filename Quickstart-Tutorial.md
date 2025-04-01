@@ -12,8 +12,8 @@ Minimum required OS is Windows 7.
 
 1. **Download and install latest version of RibbonFramework (RibbonFramework.dll, RibbonTools64.exe)**
 
-Download "msi.zip" from the latest release in the [Releases page of the GitHub repository](https://github.com/harborsiem/WinForms-Ribbon/releases). Unzip "msi.zip" and install "RibbonTools.msi".
-@Todo: Ribbon.msi installs Ribbon.dll to the Global Assembly Cache (GAC). The Ribbon.dll contains a Ribbon Control and mainly the Wrapper Classes for the Ribbon Elements.
+The library RibbonFramework.dll you can get from [NuGet as a package](https://www.nuget.org/packages/RibbonFramework.CCW). 
+Download "RibbonTools.zip" from the latest release in the [Releases page of the GitHub repository](https://github.com/harborsiem/WinForms-Ribbon/releases). Unzip "RibbonTools.zip" and install "RibbonTools.msi".
 RibbonTools.msi installs the components to the 64 Bit ProgramFiles folder RibbonTools64 and adds the folder to the Environment Path.
 RibbonTools64.exe will build a RibbonMarkup.ribbon file by default and optional other files.
 You can start the app RibbonTools64 from Windows Startmenu or from a command line.
@@ -28,5 +28,5 @@ You can start the app RibbonTools64 from Windows Startmenu or from a command lin
 2. **Create a WinForms application with ribbon support**
 
 See [First WinForms Ribbon Application](First-WinForms-Ribbon-Application) in this Wiki.
-For more Ribbon functionality use the RibbonTools64 for designing, building and previewing  your application. Use the wrapper class RibbonItems.Designer.cs and extend this class or another class with code behind (events, logic, etc) for the Ribbon.
+For more Ribbon functionality use the RibbonTools64 for designing, building and previewing your application. Use the partial wrapper class RibbonItems.Designer.cs and extend this class or another class with code behind (events, logic, etc) for the Ribbon.
 That’s all. So, have a lot of fun playing with the samples included in this Github repository too.
