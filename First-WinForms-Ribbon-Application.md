@@ -13,22 +13,8 @@ Browse with the name RibbonFramework.CCW and install this package.
 Now the library RibbonFramework is present in your project. You can also see the class RibbonFramework => RibbonStrip in the designer toolbox.
 Place the RibbonStrip with the WinForms Designer with Dock.Top to the Form.
 
-Also, add to your main form (form1.cs) the following lines:
-
-```cs
-
-using WinForms.Ribbon;
-
-public partial class Form1 : Form
-{
-    private RibbonStrip _ribbon = new RibbonStrip();
-    …
-
-```
-
-
 **Step 2 – Add ribbon markup XML file**
-Add an empty file named RibbonMarkup.xml to the Visual Studio project with "Properties -> Build Action" = Content. One can also create the RibbonMarkup.xml by the tool *RibbonTools*. After creating one had to add this file to his project.
+Add an empty file named RibbonMarkup.xml to the Visual Studio project with "Properties -> Build Action" = Content. One can also create the RibbonMarkup.xml by the tool *RibbonTools64*. After creating one had to add this file to his project.
 
 Set the file text to the following:
 
@@ -59,11 +45,11 @@ This will [visual] assist you in the future while editing the ribbon markup file
 
 **Step 3 – Compile markup XML file**
 
-Open a Console window at your markup XML file and type *RibbonTools RibbonMarkup.xml --build*.
+Open a Console window at your markup XML file and type *RibbonTools64 RibbonMarkup.xml --build*.
 
-This Command calls the Markup compiler UICC.exe, the ResourceCompiler Rc.exe and the Linker Link.exe to build a Resource dll named RibbonMarkup.ribbon and a file RibbonItems.Designer.cs or RibbonItems.Designer.vb.
+This command calls the Markup compiler UICC.exe, the ResourceCompiler Rc.exe and the Linker Link.exe to build a Resource dll named RibbonMarkup.ribbon and a file RibbonItems.Designer.cs or RibbonItems.Designer.vb.
 
-Another way is to use the GUI program RibbonTools, which you can find in the Windows StartMenu. Now you can open your RibbonMarkup.xml and build the RibbonMarkup.ribbon and a file named RibbonItems.Designer.cs or RibbonItems.Designer.vb.
+Another way is to use the GUI program RibbonTools64, which you can find in the Windows StartMenu. Now you can open your RibbonMarkup.xml and build the RibbonMarkup.ribbon and a file named RibbonItems.Designer.cs or RibbonItems.Designer.vb.
 
 Explanation:
 The first program UICC.exe compiles the ribbon markup file to a binary compressed format, along with a small RC file that describes it.
@@ -78,7 +64,7 @@ Add the files RibbonMarkup.ribbon and RibbonItems.Designer.cs to your project. T
 
  ![](./Images/Embedded.png)
 
-In Windows Form Designer mark to the Ribbon. Now you have to set in the Properties Page of the Ribbon Control the Property *ResourceName* to *[default_namespace_of_the_project].RibbonMarkup.ribbon*.
+In Windows Form Designer mark to the RibbonStrip. Now you have to set in the Properties page of the RibbonStrip control the Property *MarkupResource* to *[default_namespace_of_the_project].RibbonMarkup.ribbon*.
 
 
 

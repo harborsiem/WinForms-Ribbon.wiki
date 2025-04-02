@@ -33,7 +33,10 @@ In order to facilitate the use of the ribbon within .NET applications we will cr
 Ribbon class is able to support applications with one or more ribbons on different forms.
 This class, named RibbonStrip, will be in charge of initialization and communication with the Windows Ribbon Framework.
 
-The RibbonStrip class will provide an implementation of *IUIApplication* and handle all the COM details. The RibbonStrip class is derived from the *System.Windows.Forms.Control* class and handle the steps 4 to 7 written before. The RibbonStrip must be placed to a Windows Form directly with Top docking.
+The RibbonStrip class will provide an implementation of *IUIApplication* and handle all the COM details.
+The RibbonStrip class is derived from the *System.Windows.Forms.Control* class and handle the steps 4 to 7 written before.
+The RibbonStrip must be placed to a Windows Form directly with Top docking.
+The binary markup must be set to **Embedded Resource** and a reference must be set to RibbonStrip property **MarkupResource**.
 
 The idea is to have your application provide only the minimal required details for the ribbon to work.
 
