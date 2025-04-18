@@ -1,7 +1,7 @@
 ﻿## UI_HSBCOLOR
 
 It is a helper struct for Hue, Saturation, Brightness (HSB) colors in the Ribbon.
-The conversion from / to Color or COLORREF is not lossless.
+The conversion from / to Color or COLORREF (_COLORREF) is not lossless.
 
 **Public constructors, methods, properties and events:**
 
@@ -13,7 +13,7 @@ The conversion from / to Color or COLORREF is not lossless.
 | UI_HSBCOLOR() | Initializes a new instance of the UI_HSBCOLOR struct. |
 | UI_HSBCOLOR(uint) | Initializes a new instance of the UI_HSBCOLOR struct by a HSB value. |
 | UI_HSBCOLOR(byte, byte, byte) | Initializes a new instance of the UI_HSBCOLOR struct by HSB parts. |
-| UI_HSBCOLOR(uint, bool) | Initializes a new instance of the UI_HSBCOLOR struct by a COLORREF. bool is a dummy parameter. |
+| UI_HSBCOLOR(_COLORREF) | Initializes a new instance of the UI_HSBCOLOR struct by a COLORREF. |
 | UI_HSBCOLOR(Color) | Initializes a new instance of the UI_HSBCOLOR struct by a Color. |
 
 **Methods:**
@@ -22,7 +22,7 @@ The conversion from / to Color or COLORREF is not lossless.
 | ----------------------------------- | ------------------------------------------------------------ |
 |                                     |                                                              |
 | ToColor() | Get the Color. |
-| ToColorRef() | Get the COLOREF. |
+| ToColorRef() | Get the COLOREF (_COLORREF). |
 
 **Properties:**
 

@@ -23,7 +23,8 @@ In the markup file this control is called **FontControl**
 | Enabled | Get, Set the enabled state. |
 | Name |  Get, Set an optional Name. |
 | Ribbon | Get the RibbonStrip (set by constructor). |
-| Keytip | Get, Set a Keytip string. If Keytip is only set by Markup resource you get a value of null (nothing). |
+| ResourceIds | Get class *MarkupResIds*. This class delivers all markup resource ids for a *Command*. Only available if **RibbonStrip.Markupheader** is set. |
+| Keytip | Get, Set a Keytip string. See Note below. |
 | Tag | Get, Set an optional Tag. |
 | Family | Get, Set The selected font family name. |
 | Size | Get, Set The size of the font. |
@@ -46,3 +47,8 @@ In the markup file this control is called **FontControl**
 | CancelPreview | User can handle changed selected item. EventArgs are FontControlEventArgs. |
 | CreateUICommand                     | Control is created by the Ribbon Framework                   |
 | DestroyUICommand                    | Control is destroyed by the Ribbon Framework                 |
+
+> !Note:  
+> For properties *Keytip*, *LableTitle*, *LabelDescription*, *TooltipTitle* and *TooltipDescription*:
+> If listed property value is only set by Markup resource you get a value of null (nothing).
+> But if you set RibbonStrip property *MarkupHeader* to the '**Embedded Resource**' RibbonMarkup.h file, you will get the correct string.

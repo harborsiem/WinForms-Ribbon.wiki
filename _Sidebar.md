@@ -51,10 +51,12 @@
 
 * RibbonFramework classes, interfaces, enums
 	* [CollectionItem](CollectionItem)
+	* [_COLORREF](COLORREF)
 	* [EventLogger](EventLogger)
 	* [FontPropertyStore](FontPropertyStore)
 	* [Framework Enums](FrameworkEnums)
 	* [IRibbonControl](IRibbonControl)
+	* [MarkupResIds](MarkupResIds)
 	* [SelectedItem of T](SelectedItem)
 	* [UICollection of T](UICollection)
 	* [UI_HSBCOLOR](UI_HSBCOLOR)

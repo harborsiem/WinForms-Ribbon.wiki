@@ -23,15 +23,16 @@ In the markup file this control is called **Button**
 | Enabled | Get, Set the enabled state. |
 | Name | Get, Set an optional Name. |
 | Ribbon | Get the RibbonStrip (set by constructor).  |
-| Keytip | Get, Set a Keytip string. If Keytip is only set by Markup resource you get a value of null (nothing). |
-| Label | Get, Set a Label (LabelTitle) string. If Label is only set by Markup resource you get a value of null (nothing). |
-| LabelDescription | Get, Set a LabelDescription string. (unused) If LabelDescription is only set by Markup resource you get a value of null (nothing). |
-| TooltipTitle | Get, Set a TooltipTitle string. If TooltipTitle is only set by Markup resource you get a value of null (nothing). |
-| TooltipDescription | Get, Set a TooltipDescription string. If TooltipDescription is only set by Markup resource you get a value of null (nothing). |
-| LargeImage | Get, Set UIImage. If value is only set by Markup resource you get a value of null (nothing). |
-| SmallImage | Get, Set UIImage. If value is only set by Markup resource you get a value of null (nothing). |
-| LargeHighContrastImage | Get, Set UIImage. If value is only set by Markup resource you get a value of null (nothing). |
-| SmallHighContrastImage | Get, Set UIImage. If value is only set by Markup resource you get a value of null (nothing). |
+| ResourceIds | Get class *MarkupResIds*. This class delivers all markup resource ids for a *Command*. Only available if **RibbonStrip.Markupheader** is set. |
+| Keytip | Get, Set a Keytip string. See Note below. |
+| Label | Get, Set a Label (LabelTitle) string. See Note below. |
+| LabelDescription | Get, Set a LabelDescription string. (unused) See Note below. |
+| TooltipTitle | Get, Set a TooltipTitle string. See Note below. |
+| TooltipDescription | Get, Set a TooltipDescription string. See Note below. |
+| LargeImage | Get, Set UIImage. See Note below. |
+| SmallImage | Get, Set UIImage. See Note below. |
+| LargeHighContrastImage | Get, Set UIImage. See Note below. |
+| SmallHighContrastImage | Get, Set UIImage. See Note below. |
 | Tag |  Get, Set an optional Tag. |
 
 **Events:**
@@ -42,3 +43,12 @@ In the markup file this control is called **Button**
 | Click | User can handle the click of the button. |
 | CreateUICommand                     | Control is created by the Ribbon Framework                   |
 | DestroyUICommand                    | Control is destroyed by the Ribbon Framework                 |
+
+> !Note:  
+> For properties *Keytip*, *LableTitle*, *LabelDescription*, *TooltipTitle* and *TooltipDescription*:
+> If listed property value is only set by Markup resource you get a value of null (nothing).
+> But if you set RibbonStrip property *MarkupHeader* to the '**Embedded Resource**' RibbonMarkup.h file, you will get the correct string.
+
+> !Note:  
+> For properties *SmallImage*, *LargeImage*, *SmallHighContrastImage* and *LargeHighContrastImage*:
+> If listed property value is only set by Markup resource you get a value of null (nothing).

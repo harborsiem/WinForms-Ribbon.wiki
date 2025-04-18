@@ -23,6 +23,7 @@ In the markup file this control is called **QuickAccessToolbar**
 | CommandType |  Get the CommandType. Before this control is in view by the UI, the CommandType is Unknown. After this control is first time in UI view the CommandType is CommandCollection. |
 | Name |  Get, Set an optional Name. |
 | Ribbon | Get the RibbonStrip (set by constructor). |
+| ResourceIds | Get class *MarkupResIds*. This class delivers all markup resource ids for a *Command*. Only available if **RibbonStrip.Markupheader** is set. |
 | QatItemsSource | Get a Command collection for QuickAccessToolbar items. |
 | Tag | Get, Set an optional Tag. |
 
