@@ -63,18 +63,20 @@
 	* [UIImage](UIImage)
 
 * RibbonFramework features
-    * [ApplicationModes]()
+    * [4 byte Unicode characters (eg. Chinese) and line breaks](Unicode_LineBreaks)
+	* [Alternative TextBox](Alternative-TextBox)
+    * [ApplicationModes](ApplicationModes)
 	* [Changing ribbon colors]()
 	* [SizeDefinition]()
 
 * RibbonTools
    * [RibbonTools64](RibbonTools64)
-	; Development support for creating markup files for the Ribbon framework.
+   ; Development support for creating markup files for the Ribbon framework.
    * [Create a new project](Create-a-new-project)
-   Create a WordPad sample project
+   ; Create a WordPad sample project
    * [Specifying Ribbon Commands](Specifying-Ribbon-Commands)
    * [Designing Ribbon Views](Designing-Ribbon-Views)
    * [Preview the Ribbon](Preview-the-Ribbon)
    * [Wrapper class RibbonItems](Wrapper-class-RibbonItems)
-   An auto generated wrapper class from the ribbon markup.
+   ; An auto generated wrapper class from the ribbon markup.
    * [Convert Image to ARGB Bitmap](Convert-Image-to-Alpha-Bitmap)
