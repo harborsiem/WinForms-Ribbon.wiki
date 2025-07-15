@@ -65,9 +65,44 @@
 * RibbonFramework features
     * [4 byte Unicode characters (eg. Chinese) and line breaks](Unicode_LineBreaks)
 	* [Alternative TextBox](Alternative-TextBox)
-    * [ApplicationModes](ApplicationModes)
-	* [Changing ribbon colors]()
-	* [SizeDefinition]()
+
+* RibbonFramework Samples
+    * [ApplicationMenu with Buttons](ApplicationMenu-with-Buttons)
+	; How to use the ribbon application menu.
+	* [ApplicationMenu with SplitButton and DropDownButton](SplitButton-and-DropDownButton)
+	; How to use the ribbon application menu with ribbon split button and ribbon dropdown button controls.
+	* [Tabs, Groups and HelpButton](Tabs,-Groups-and-HelpButton)
+	; How to use ribbon tabs, groups and the ribbon help button control.
+	* [Spinner](Spinner)
+	; How to use the ribbon spinner control.
+	* [ComboBox](ComboBox)
+	; How to use the ribbon combo box control.
+	* [Changing Ribbon Colors]()
+	; How to change the ribbon colors.
+	* [Working with Images](Working-with-Images)
+    ; How to work with images in the ribbon.
+	* [DropDownGallery, SplitButtonGallery and InRibbonGallery](GalleryControls)
+	; How to use the ribbon drop down gallery, split button gallery and in ribbon gallery controls.
+	* [CheckBox and ToggleButton](CheckBox-and-ToggleButton)
+	; How to use the ribbon check box and toggle button controls.
+	* [DropDownColorPicker](DropDownColorPicker)
+	; How to use the ribbon drop down color picker control.
+	* [FontControl](FontControl)
+	; How to use the ribbon font control.
+	* [ApplicationModes](ApplicationModes)
+	; How to work with ribbon application modes.
+	* [ContextualTabs](Contextualtabs)
+	; How to work with ribbon contextual tabs.
+	* [ContextPopup](ContextPopup)
+	; How to work with ribbon context popup.
+	* [RecentItems](RecentItems)
+	; How to work with ribbon recent items control.
+	* [QuickAccessToolbar](QuickAccessToolbar)
+	; How to work with the ribbon quick access toolbar.
+	* [SizeDefinition](SizeDefinition)
+	; How to define custom size definitions for ribbon group elements.
+	* [Localization](Localization)
+	; How to localize a ribbon.
 
 * RibbonTools
    * [RibbonTools64](RibbonTools64)
