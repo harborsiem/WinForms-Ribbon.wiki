@@ -10,16 +10,8 @@ Every ribbon control has properties that defines the way it looks and behaves. H
 
 **ComboBox Value Related Properties** (with internal details)
 
-- *ItemsSource* – The list of ComboBox items. It is exposed as an *IUICollection* where every element in the collection is of type: *IUISimplePropertySet*. More on this later.
- Property Identifier: UI_PKEY_ItemsSource
-
-or
 - *GalleryItemItemsSource* - The list of ComboBox items. It is exposed as an *UICollection* where every element in the collection is of type: *GalleryItemPropertySet*.
 
-- *Categories* – The list of categories. Also exposed as an *IUICollection* of *IUISimplePropertySet* elements.
- Property Identifier: UI_PKEY_Categories
-
-or
 - *GalleryCategories* - The list of categories. Also exposed as an *UICollection* of *GalleryItemPropertySet* elements.
 
 - *SelectedItem* – The index of the selected item in the ComboBox. If nothing is selected returns *UI_Collection_InvalidIndex*, which is a fancy way to say -1.

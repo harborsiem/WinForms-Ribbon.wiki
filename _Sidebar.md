@@ -77,7 +77,7 @@
 	; How to use the ribbon spinner control.
 	* [ComboBox](ComboBox)
 	; How to use the ribbon combo box control.
-	* [Changing Ribbon Colors]()
+	* [Changing Ribbon Colors](Changing-Ribbon-Colors)
 	; How to change the ribbon colors.
 	* [Working with Images](Working-with-Images)
     ; How to work with images in the ribbon.
