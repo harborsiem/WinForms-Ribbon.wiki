@@ -7,9 +7,9 @@ As I’ve mentioned in previous posts, you can download the code for my ribbon w
 In this post I’ll review how to create your first, ribbon-enabled WinForms application, the result is the sample application “01-AddingRibbonSupport”, included on the site.
 
 **Step 1 – Reference RibbonFramework for WinForms**
-Create a new C# .NET WinForms application (Minimum .NET version = 8.0).
+Create a new C# .NET WinForms application (Minimum .NET version = 8.0, Minimum .NET Framework version = 4.6.2).
 Go to the Solution Explorer in Visual Studio (2022), select Dependencies and manage NuGet packages by right clicking.
-Browse with the name RibbonFramework.CCW and install this package.
+Browse with the name RibbonFramework.CCW (only .NET8 and later) or RibbonFramework.RCW and install this package.
 Now the library RibbonFramework is present in your project. You can also see the class RibbonFramework => RibbonStrip in the designer toolbox.
 Place the RibbonStrip with the WinForms Designer with Dock.Top to the Form.
 
