@@ -115,3 +115,6 @@
    * [Wrapper class RibbonItems](Wrapper-class-RibbonItems)
    ; An auto generated wrapper class from the ribbon markup.
    * [Convert Image to ARGB Bitmap](Convert-Image-to-Alpha-Bitmap)
+
+* How to ...
+   * [News and Hints](News-and-Hints)
