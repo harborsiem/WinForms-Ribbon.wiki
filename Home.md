@@ -13,7 +13,7 @@ It is only available for **.NET (Core)**. The other one is a Runtime callable wr
 See [Nuget RibbonFramework.CCW](https://www.nuget.org/packages/RibbonFramework.CCW),
 [Nuget RibbonFramework.RCW](https://www.nuget.org/packages/RibbonFramework.RCW) and
 [Releases](https://github.com/harborsiem/WinForms-Ribbon/releases) page. Please install the latest version.
-- And of course there are a lot of **samples** and **documentation** (Todo). 
+- And of course there are a lot of **samples** and **documentation**. 
 
 ***
 

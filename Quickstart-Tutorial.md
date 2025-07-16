@@ -12,7 +12,7 @@ Minimum required OS is Windows 7.
 
 1. **Download and install latest version of RibbonFramework (RibbonFramework.dll, RibbonTools64.exe)**
 
-The library RibbonFramework.dll you can get from [NuGet as a package](https://www.nuget.org/packages/RibbonFramework.CCW). 
+The library RibbonFramework.dll you can get from NuGet as a package [CCW version](https://www.nuget.org/packages/RibbonFramework.CCW) or [RCW version](https://www.nuget.org/packages/RibbonFramework.RCW). 
 Download "RibbonTools.zip" from the latest release in the [Releases page of the GitHub repository](https://github.com/harborsiem/WinForms-Ribbon/releases). Unzip "RibbonTools.zip" and install "RibbonTools.msi".
 RibbonTools.msi installs the components to the 64 Bit ProgramFiles folder RibbonTools64 and adds the folder to the Environment Path.
 RibbonTools64.exe will build a RibbonMarkup.ribbon file by default and optional other files.
