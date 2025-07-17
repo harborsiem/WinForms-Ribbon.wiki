@@ -76,7 +76,7 @@ The views section:
 - *ResizeType* – Allow resize of the ComboBox. Can be *NoResize* or *VerticalResize*.
 
 **Using ComboBox – Code Behind**
-In a similar way to the spinner control, I’ve created a helper classes that encapsulates the interaction between the ComboBox and ribbon framework. To use the ComboBox, create a *RibbonComboBox* instance, passing to the constructor the *Ribbon* instance and command ID of the ComboBox:
+In a similar way to the spinner control, I’ve created a helper classes that encapsulates the interaction between the ComboBox and ribbon framework. To use the ComboBox, create a *RibbonComboBox* instance, passing to the constructor the *RibbonStrip* instance and Command Id of the ComboBox:
 
 ```cs
 
