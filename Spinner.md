@@ -95,7 +95,7 @@ The views section is also simple:
 ```
 
 **Using Spinner – Code Behind**
-To help us manipulate the spinner I’ve created a helper class that encapsulates all the work regarding the ribbon framework. To use it, create a *RibbonSpinner* instance, passing to the constructor the *Ribbon* instance and command ID of the spinner:
+To help us manipulate the spinner I’ve created a helper class that encapsulates all the work regarding the ribbon framework. To use it, create a *RibbonSpinner* instance, passing to the constructor the *RibbonStrip* instance and command ID of the spinner:
 
 ```cs
 

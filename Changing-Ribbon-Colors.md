@@ -23,10 +23,35 @@ Following is an example of how to use it:
 
 ```cs
 
-private void Form1_Load(object sender, EventArgs e)
+partial class RibbonItems
 {
-    // set ribbon colors
-    _ribbon.SetColors(Color.Wheat, Color.IndianRed, Color.BlueViolet);
+    UI_HSBCOLOR _backgroundDefault;
+    UI_HSBCOLOR _highlightDefault;
+    UI_HSBCOLOR _textDefault;
+    UI_HSBCOLOR _appButtonColorDefault;
+    UI_HSBCOLOR _backgroundCurrent;
+    UI_HSBCOLOR _highlightCurrent;
+    UI_HSBCOLOR _textCurrent;
+    UI_HSBCOLOR _appButtonColorCurrent;
+
+    public void Init()
+    {
+        ToggleDark.ToggleChanged += ToggleDark_ToggleChanged;
+        ButtonDefaultColors.Click += ButtonDefaultColors_Click;
+    }
+
+    public void Load()
+    {
+        _backgroundDefault = Ribbon.GetBackgroundColor();
+        _highlightDefault = Ribbon.GetHighlightColor();
+        _textDefault = Ribbon.GetTextColor();
+        _appButtonColorDefault = Ribbon.GetApplicationButtonColor();
+        // set ribbon colors
+        Ribbon.SetBackgroundColor(_backgroundCurrent = new UI_HSBCOLOR(Color.Wheat));
+        Ribbon.SetHighlightColor(_highlightCurrent = new UI_HSBCOLOR(Color.IndianRed));
+        Ribbon.SetTextColor(_textCurrent = new UI_HSBCOLOR(Color.BlueViolet));
+        //Ribbon.SetApplicationButtonColor(_appButtonColorCurrent = new UI_HSBCOLOR(Color.BlueViolet));
+    }
 }
 
 ```
@@ -34,50 +59,15 @@ private void Form1_Load(object sender, EventArgs e)
 
 
 **Behind the scenes**
-What the SetColors method actually does is:
+What the SetxxxColor method actually does is:
 
 - Get *IPropertyStore* interface from the *IUIFramework* (which represents the ribbon framework)
 
-- Create 3 *PropVariant* variables that will hold the 3 colors we want to set
+- Create a *PROPVARIANT* variable that will hold the UI_HSBCOLOR we want to set
 
-- Convert the colors: RGB –> HSL –> HSB –> uint, see next section.
+- Convert the color: RGB –> HSL –> HSB –> uint, see next section.
 
-- Set the relevant properties with the converted colors values
-
-```cs
-
-public void SetColors(Color background, Color highlight, Color text)
-{
-    if (_framework == null)
-    {
-        return;
-  }
-    
-  IPropertyStore propertyStore = (IPropertyStore)_framework;
-  PropVariant backgroundColorProp = new PropVariant();
-  PropVariant highlightColorProp = new PropVariant();
-    PropVariant textColorProp = new PropVariant();
-    uint backgroundColor = ColorHelper.RGBToUInt32(background);
-    
-    uint highlightColor = ColorHelper.RGBToUInt32(highlight);
-    
-    uint textColor = ColorHelper.RGBToUInt32(text);
-    
-    backgroundColorProp.SetUInt(backgroundColor);
-    highlightColorProp.SetUInt(highlightColor);
-    textColorProp.SetUInt(textColor);
-    
-    propertyStore.SetValue(ref RibbonProperties.UI_PKEY_GlobalBackgroundColor, 
-                           ref backgroundColorProp);
-    propertyStore.SetValue(ref RibbonProperties.UI_PKEY_GlobalHighlightColor, 
-                           ref highlightColorProp);
-    propertyStore.SetValue(ref RibbonProperties.UI_PKEY_GlobalTextColor, 
-                           ref textColorProp);
-    propertyStore.Commit();
-}
-
-```
-
+- Set the relevant properties by calling a suitable ctor UI_HSBCOLOR with the converted color value
 
 
 **Color Format**

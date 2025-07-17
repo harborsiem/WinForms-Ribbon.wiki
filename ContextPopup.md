@@ -75,7 +75,7 @@ Things to note:
 In order to show the predefined context popups I present here two ways: the recommended way and the convenient way.
 
 <u>The recommended way</u>.
-Use the method, *Ribbon.ShowContextPopup* to show a given context popup in a certain location, usually as a response to right clicking:
+Use the method, *RibbonStrip.ShowContextPopup* to show a given context popup in a certain location, usually as a response to right clicking:
 
 ```cs
 

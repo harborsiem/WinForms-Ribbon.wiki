@@ -10,7 +10,7 @@ Every ribbon control has properties that defines the way it looks and behaves. H
 
 **ComboBox Value Related Properties** (with internal details)
 
-- *GalleryItemItemsSource* - The list of ComboBox items. It is exposed as an *UICollection* where every element in the collection is of type: *GalleryItemPropertySet*.
+- *GalleryItemItemsSource* - The list of ComboBox items. It is exposed as an *UICollection* where every element in the collection is of type: *CategoriesPropertySet*.
 
 - *GalleryCategories* - The list of categories. Also exposed as an *UICollection* of *GalleryItemPropertySet* elements.
 
@@ -31,9 +31,9 @@ See these sections at [Windows Ribbon for WinForms, Spinner](Spinner)
 
 **ComboBox Methods**
 
-- *void InvalidateCategories()* - Invalidate Categories for the Ribbon UI
+- *void InvalidateCategories()* - Invalidate GalleryCategories for the Ribbon UI
 
-- *void InvalidateItemsSource()* - Invalidate ItemsSource for the Ribbon UI
+- *void InvalidateItemsSource()* - Invalidate GalleryItemItemsSource for the Ribbon UI
 
 **Using ComboBox – Ribbon Markup**
 As always, a command should be defined:
@@ -113,7 +113,7 @@ partial class RibbonItems
 > !Note:  
 > We set the RepresentativeString property BEFORE the initializing the ribbon framework. This is because for some reason the framework reads this property only once, when the ribbon is initialized. This means that if you change it after initialization it will have no affect since the framework doesn’t reads this property anymore. By the way, according to the current documentation of the ribbon framework, this property is not part of the ComboBox, but as mentioned earlier, this property controls the width of the ComboBox.
 
-In the next code snippet, you can see how to use another helper class, named *GalleryItemPropertySet*. This class represents a container for properties of a single element in an *IUICollection*.
+In the next code snippet, you can see how to use another helper classes, named *CategoriesPropertySet* and *GalleryItemPropertySet*. This class represents a container for properties of a single element in an *IUICollection*.
 
 Adding categories and items to the ComboBox is done like this:
 

@@ -21,7 +21,7 @@ The galleries that we will soon review comes in two flavors: item galleries and 
 
 - Item galleries support preview. This means you get a “preview” notification (event) when you move over an item and also a “cancel preview” notification when you cancel the selection.
 
-- A single item in an item gallery has the following properties: Label, Image and Category ID.
+- A single item in an item gallery has the following properties: Label, Image and Category Id.
 
 > !Note:  
 > A ComboBox ribbon control is also an item gallery.
