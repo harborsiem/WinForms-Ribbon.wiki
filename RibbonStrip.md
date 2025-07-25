@@ -53,8 +53,6 @@ This class can be placed by the WinForms designer to a *Form* with *Top* docking
 | IsInitialized |  Check if ribbon framework has been initialized. |
 | Minimized |  Specifies whether the ribbon is in a collapsed or expanded state. |
 | QuickAccessToolbarDock |  Specifies whether the quick access toolbar is docked at the top or at the bottom. |
-| ApplicationButtonColor | Get, Set color of application button. Newer Windows version required. |
-| DarkModeRibbon | Get, Set Darkmode or Lightmode for the Ribbon. Newer Windows version required. |
 | MarkupHandle | The LoadLibrary handle for MarkupResource. |
 
 **Events:**
