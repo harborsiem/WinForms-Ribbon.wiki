@@ -4,7 +4,7 @@
 
 [Microsoft Windows Ribbon Framework](https://docs.microsoft.com/en-us/windows/win32/windowsribbon/-uiplat-windowsribbon-entry)
 
-[Table of Content for Documentation](https://www.codeproject.com/Articles/55599/Windows-Ribbon-for-WinForms-Part-Table-of-Conten)
+[Table of Content for older Documentation](https://www.codeproject.com/Articles/55599/Windows-Ribbon-for-WinForms-Part-Table-of-Conten)
 
 [Windows Ribbon Framework for Delphi](https://bilsen.com/windowsribbon/index.shtml)
 From this page you can get a very good tutorial for the Ribbon.

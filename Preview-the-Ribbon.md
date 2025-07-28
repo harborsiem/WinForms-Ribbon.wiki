@@ -1,13 +1,13 @@
 ## Preview the Ribbon
 
-Before we get into the details, let’s build and preview the project. Choose "Project | Build (Ctrl F9)" or click the Build button on the toolbar. The RibbonTools64 will now perform the following steps:
+Before we get into the details, let’s build and preview the project. Choose "Project | Build (Ctrl F9)" or click the Build button on the toolbar. RibbonTools64 will now perform the following steps:
 
 1. Save the ribbon project to an XML file (RibbonMarkup.xml in this example).
 2. Call the Microsoft Ribbon Compiler (UICC.exe) to compile this XML file into a binary version (RibbonMarkup.bml), a header file (RibbonMarkup.h) and a resource script file (RibbonMarkup.rc).
 3. Call the Microsoft Resource Compiler (RC.exe) to compile the RibbonMarkup.rc file and all related images files into a resource file (RibbonMarkup.res).
 4. Call the Microsoft Linker (Link.exe) to generate a resource DLL (RibbonMarkup.ribbon).
 5. Convert the xml file and the generated header file (RibbonMarkup.h) to a C# or Visual Basic (VB) source file (RibbonItems.Designer.cs or RibbonItems.Designer.vb). One of these files will be used later in your project to access the ribbon commands and controls in the code behind.
-The output of these processes will be shown at the bottom of the screen in the Output window. If all steps succeed, you can now press the Preview button on the toolbar. The RibbonTools64 will open the generated resource DLL and use it to create a preview form:
+The output of these processes will be shown at the bottom of the screen in the Output window. If all steps succeed, you can now press the Preview button on the toolbar. RibbonTools64 will open the generated resource DLL and use it to create a preview form:
 
 ![Preview](./RibbonTools_Images/Preview.png)
 

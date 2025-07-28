@@ -3,7 +3,7 @@
 We will start looking at some code.
 
 **Creating .NET wrappers**
-The first thing needed for using Windows Ribbon from .NET is converting the C++ / COM definitions to C# ones. The conversions
+The first thing needed for using WinForms-Ribbon from .NET is converting the C++ / COM definitions to C# ones. The conversions
 are done mainly by [Microsoft CsWin32 project](https://github.com/microsoft/CsWin32). I only have to define the needed COM-interfaces and other native methods to the files NativeMethods.txt and NativeMethods.json 
 
 The files relevant to Ribbon are: UIRibbon.idl, UIRibbonKeydef.h and UIRibbonPropertyHelpers.h. Note that UIRibbon.h is not interesting since it is auto-generated from UIRibbon.idl by the MIDL compiler. All these files are installed with [Windows 7 SDK](https://developer.microsoft.com/en-us/windows/downloads/sdk-archive) or a later Windows SDK.
@@ -21,16 +21,16 @@ To initialize a ribbon in your application you need to do the following:
 
 4. On application load, CoCreateInstance the UIRibbonFramework class which implements [IUIFramework](https://learn.microsoft.com/en-us/windows/win32/api/uiribbon/nn-uiribbon-iuiframework) interface.
 
-5. Call [framework.Initialize](https://learn.microsoft.com/en-us/windows/win32/api/uiribbon/nf-uiribbon-iuiframework-initialize) and pass it a reference to your implementation of the [IUIApplication](https://learn.microsoft.com/en-us/windows/win32/api/uiribbon/nn-uiribbon-iuiapplication) interface along with the HWND of your application window.
+5. Call [IUIFramework.Initialize](https://learn.microsoft.com/en-us/windows/win32/api/uiribbon/nf-uiribbon-iuiframework-initialize) and pass it a reference to your implementation of the [IUIApplication](https://learn.microsoft.com/en-us/windows/win32/api/uiribbon/nn-uiribbon-iuiapplication) interface along with the HWND of your application window.
 
 6. The IUIApplication interface supply a callback for the ribbon framework to call when it needs a command handler, for handling commands (represented as buttons, combos and the other usual controls).
 
-7. Call [framework.LoadUI](https://learn.microsoft.com/en-us/windows/win32/api/uiribbon/nf-uiribbon-iuiframework-loadui) which loads the pre-compiled resource and shows the actual ribbon.
+7. Call [IUIFramework.LoadUI](https://learn.microsoft.com/en-us/windows/win32/api/uiribbon/nf-uiribbon-iuiframework-loadui) which loads the pre-compiled resource and shows the actual ribbon.
 
 **What have I done, up until now?**
 
 In order to facilitate the use of the ribbon within .NET applications we will create a class that will be used as a [façade](http://en.wikipedia.org/wiki/Facade_pattern) for the Windows Ribbon Framework.
-Ribbon class is able to support applications with one or more ribbons on different forms.
+RibbonStrip class is able to support applications with one or more ribbons on different forms.
 This class, named RibbonStrip, will be in charge of initialization and communication with the Windows Ribbon Framework.
 
 The RibbonStrip class will provide an implementation of *IUIApplication* and handle all the COM details.

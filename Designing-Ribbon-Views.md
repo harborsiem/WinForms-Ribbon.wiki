@@ -1,6 +1,6 @@
 ## Designing Ribbon Views
 
-Now we can start with the actual design of the ribbon. The Views tab of the RibbonTools64 lets you design the two types of views that the Ribbon Framework supports: Ribbons and Context Popups.
+Now we can start with the actual design of the ribbon. The Views tab of the RibbonTools64 lets you design the two types of views that the Ribbon Framework supports: Ribbon and Context Popups.
 
  ![ViewGroup](./RibbonTools_Images/ViewGroup.png)
 
